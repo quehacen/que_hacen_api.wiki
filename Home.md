@@ -97,6 +97,12 @@ or download ZIP
 
 `https://github.com/quehacen/que_hacen_api/archive/master.zip`
 
+
+Install all this application packages
+
+`npm install` 
+
+
 start this application as backend services 
 
 `nohup node index.js &`
