@@ -1,8 +1,7 @@
 Welcome to the que_hacen_api wiki!
 
-Welcome to the que_hacen wiki!
 
-# ** Installation of Nodejs on Ubuntu**
+# **Installation of Nodejs on Ubuntu**
 
 Execute command on terminal to install Nodejs
 
